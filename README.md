@@ -89,6 +89,7 @@ Available routes vary by asset and network. Start with the [official bridging gu
 - [Allium](https://www.allium.so): Indexed blockchain data for analytics and applications. [Docs](https://docs.allium.so).
 - [CoinGecko](https://www.coingecko.com): Token prices, market data and venue coverage.
 - [Zerion](https://zerion.io): Wallet data APIs and a multichain self-custody wallet. [Docs](https://zerion.io/api).
+- [MadeOnSol](https://madeonsol.com/robinhood): Robinhood Chain trading data API from its own mainnet node: DEX trades, KOL wallets, deployer history, token risk and holders, with REST, WebSocket streams and x402 pay-per-call. [Docs](https://madeonsol.com/robinhood/api).
 
 ## Wallets and institutional services
 
